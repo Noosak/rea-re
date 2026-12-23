@@ -1,0 +1,9 @@
+{
+  "name": "rea-re",
+  "displayName": "Reverse Engineer Anything (REA)",
+  "version": "1.0.0",
+  "description": "Demand-paged REA reverse-engineering MCP server (native, managed, Electron/JS, Android, firmware, pcap, and signal analysis) and companion workflow skill.",
+  "author": "Noosak",
+  "repository": "https://github.com/Noosak/rea-re",
+  "disabled": true
+}
